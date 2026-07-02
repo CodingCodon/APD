@@ -38,7 +38,7 @@ The below commands run the ADP comparison on two structures of mouse-adapted pri
 
   python contacts.py 7QIG-A.pdb
   
-  python contacts.py 7LNA-A.pdb
+  python contacts.py 8EFU-A.pdb
 
   python compare.py 7QIG-A_contacts.csv 8EFU-A_contacts.csv --flip1 --flip2 --rot1 180 --rot2 70
 ```
